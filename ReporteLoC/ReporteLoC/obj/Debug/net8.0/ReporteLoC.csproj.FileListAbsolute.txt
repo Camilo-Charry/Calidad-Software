@@ -1,0 +1,17 @@
+C:\Users\braya\source\repos\ReporteLoC\ReporteLoC\bin\Debug\net8.0\ReporteLoC.exe
+C:\Users\braya\source\repos\ReporteLoC\ReporteLoC\bin\Debug\net8.0\ReporteLoC.deps.json
+C:\Users\braya\source\repos\ReporteLoC\ReporteLoC\bin\Debug\net8.0\ReporteLoC.runtimeconfig.json
+C:\Users\braya\source\repos\ReporteLoC\ReporteLoC\bin\Debug\net8.0\ReporteLoC.dll
+C:\Users\braya\source\repos\ReporteLoC\ReporteLoC\bin\Debug\net8.0\ReporteLoC.pdb
+C:\Users\braya\source\repos\ReporteLoC\ReporteLoC\obj\Debug\net8.0\ReporteLoC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\braya\source\repos\ReporteLoC\ReporteLoC\obj\Debug\net8.0\ReporteLoC.AssemblyInfoInputs.cache
+C:\Users\braya\source\repos\ReporteLoC\ReporteLoC\obj\Debug\net8.0\ReporteLoC.AssemblyInfo.cs
+C:\Users\braya\source\repos\ReporteLoC\ReporteLoC\obj\Debug\net8.0\ReporteLoC.csproj.CoreCompileInputs.cache
+C:\Users\braya\source\repos\ReporteLoC\ReporteLoC\obj\Debug\net8.0\ReporteLoC.dll
+C:\Users\braya\source\repos\ReporteLoC\ReporteLoC\obj\Debug\net8.0\refint\ReporteLoC.dll
+C:\Users\braya\source\repos\ReporteLoC\ReporteLoC\obj\Debug\net8.0\ReporteLoC.pdb
+C:\Users\braya\source\repos\ReporteLoC\ReporteLoC\obj\Debug\net8.0\ReporteLoC.genruntimeconfig.cache
+C:\Users\braya\source\repos\ReporteLoC\ReporteLoC\obj\Debug\net8.0\ref\ReporteLoC.dll
+C:\Users\braya\source\repos\ReporteLoC\ReporteLoC\bin\Debug\net8.0\DiffPlex.dll
+C:\Users\braya\source\repos\ReporteLoC\ReporteLoC\obj\Debug\net8.0\ReporteLoC.csproj.AssemblyReference.cache
+C:\Users\braya\source\repos\ReporteLoC\ReporteLoC\obj\Debug\net8.0\ReporteLoC.csproj.Up2Date

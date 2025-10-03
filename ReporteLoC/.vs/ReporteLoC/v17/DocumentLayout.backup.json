@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gutie\\Downloads\\ReporteLoC\\ReporteLoC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CE198495-E3C6-428E-A3A0-016411A1D21F}|ReporteLoC\\ReporteLoC.csproj|c:\\users\\gutie\\downloads\\reporteloc\\reporteloc\\reporteloc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE198495-E3C6-428E-A3A0-016411A1D21F}|ReporteLoC\\ReporteLoC.csproj|solutionrelative:reporteloc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE198495-E3C6-428E-A3A0-016411A1D21F}|ReporteLoC\\ReporteLoC.csproj|c:\\users\\gutie\\downloads\\reporteloc\\reporteloc\\reporteloc\\sample.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{CE198495-E3C6-428E-A3A0-016411A1D21F}|ReporteLoC\\ReporteLoC.csproj|solutionrelative:reporteloc\\sample.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE198495-E3C6-428E-A3A0-016411A1D21F}|ReporteLoC\\ReporteLoC.csproj|c:\\users\\gutie\\downloads\\reporteloc\\reporteloc\\reporteloc\\sample_base.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{CE198495-E3C6-428E-A3A0-016411A1D21F}|ReporteLoC\\ReporteLoC.csproj|solutionrelative:reporteloc\\sample_base.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Sample_base.txt",
+              "DocumentMoniker": "C:\\Users\\gutie\\Downloads\\ReporteLoC\\ReporteLoC\\ReporteLoC\\Sample_base.txt",
+              "RelativeDocumentMoniker": "ReporteLoC\\Sample_base.txt",
+              "ToolTip": "C:\\Users\\gutie\\Downloads\\ReporteLoC\\ReporteLoC\\ReporteLoC\\Sample_base.txt",
+              "RelativeToolTip": "ReporteLoC\\Sample_base.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-09-14T18:20:13.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Sample.txt",
+              "DocumentMoniker": "C:\\Users\\gutie\\Downloads\\ReporteLoC\\ReporteLoC\\ReporteLoC\\Sample.txt",
+              "RelativeDocumentMoniker": "ReporteLoC\\Sample.txt",
+              "ToolTip": "C:\\Users\\gutie\\Downloads\\ReporteLoC\\ReporteLoC\\ReporteLoC\\Sample.txt",
+              "RelativeToolTip": "ReporteLoC\\Sample.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-09-14T16:42:42.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gutie\\Downloads\\ReporteLoC\\ReporteLoC\\ReporteLoC\\Program.cs",
+              "RelativeDocumentMoniker": "ReporteLoC\\Program.cs",
+              "ToolTip": "C:\\Users\\gutie\\Downloads\\ReporteLoC\\ReporteLoC\\ReporteLoC\\Program.cs",
+              "RelativeToolTip": "ReporteLoC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T16:42:03.841Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
